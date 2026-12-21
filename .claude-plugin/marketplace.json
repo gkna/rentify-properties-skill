@@ -1,0 +1,16 @@
+{
+  "name": "rentify-services",
+  "owner": {
+    "name": "Rentify Services"
+  },
+  "metadata": {
+    "description": "Claude plugins for Rentify Services customers."
+  },
+  "plugins": [
+    {
+      "name": "rentify-properties",
+      "source": "./plugins/rentify-properties",
+      "description": "Sign in to Rentify Services property management with your phone OTP and let Claude check your setup and answer questions about your properties, tenants and bills."
+    }
+  ]
+}

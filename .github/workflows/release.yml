@@ -1,0 +1,23 @@
+name: release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the tag matches the plugin version
+        run: |
+          version="$(jq -r .version plugins/rentify-properties/.claude-plugin/plugin.json)"
+          [ "v$version" = "$GITHUB_REF_NAME" ] || { echo "tag $GITHUB_REF_NAME != plugin version $version"; exit 1; }
+      - run: ./scripts/build-zip.sh
+      - name: Attach the zip to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 \
+            && gh release upload "$GITHUB_REF_NAME" rentify-properties-skill.zip --clobber \
+            || gh release create "$GITHUB_REF_NAME" rentify-properties-skill.zip --title "$GITHUB_REF_NAME" --generate-notes

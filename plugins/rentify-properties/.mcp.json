@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rentify": {
+      "type": "http",
+      "url": "https://rentify-mcp-ri6i3idrvq-el.a.run.app/mcp"
+    }
+  }
+}
