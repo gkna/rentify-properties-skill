@@ -27,14 +27,17 @@ step-by-step help setting up your account.
 
 ### claude.ai or the Claude desktop app
 
-1. **Add the connector.** Go to **Settings → Connectors → Add custom connector**, name it
-   `Rentify`, paste `https://rentify-mcp-ri6i3idrvq-el.a.run.app/mcp`, then choose **Add**.
-   On a Team or Enterprise plan, an owner adds it once under organization settings.
-2. **Add the skill.** Download `rentify-properties-skill.zip` from the
-   [latest release](../../releases/latest), then go to **Settings → Capabilities → Skills** and
-   upload it.
-3. **Sign in.** Choose **Connect** on the Rentify connector, enter your mobile number with the
-   country code (e.g. +91…) and the code from the SMS.
+1. Go to [Plugins](https://claude.ai/customize/plugins) → **Add → Add marketplace** and enter
+   `gkna/rentify-properties-skill`.
+2. Install **rentify-properties**.
+3. Choose **Connect** on its rentify connector, then enter your mobile number with the country code
+   (e.g. +91…) and the code from the SMS.
+
+#### Without the plugin
+
+You can also add the two parts by hand: go to **Settings → Connectors → Add custom connector** and
+paste `https://rentify-mcp-ri6i3idrvq-el.a.run.app/mcp`, then upload `rentify-properties-skill.zip`
+from the [latest release](../../releases/latest) as a skill.
 
 ### Claude Code
 

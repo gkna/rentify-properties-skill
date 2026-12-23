@@ -13,7 +13,9 @@ step-by-step help setting up your account.
 ## What it does
 
 - **Connector:** a remote MCP server run by Rentify Services. You sign in on Rentify's own page
-  with your mobile number and a one-time code. There's no API key.
+  with your mobile number and a one-time code. There's no API key. Its address is
+  `rentify-mcp-ri6i3idrvq-el.a.run.app`, our own service hosted on Google Cloud Run. It's the only
+  server this plugin connects to.
 - **Skill:** guides Claude through connecting, choosing a workspace, checking your setup and
   answering everyday questions.
 
