@@ -1,10 +1,11 @@
 {
   "name": "rentify-properties",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Connect Claude to your Rentify Services property workspace at properties.rentifyservices.com: sign in with your phone OTP, then set up and manage properties, units, tenants, bills, payments and expenses, with every change confirmed first.",
   "author": { "name": "Rentify Services" },
   "license": "MIT",
   "repository": "https://github.com/gkna/rentify-properties-skill",
   "homepage": "https://properties.rentifyservices.com",
+  "privacyPolicyUrl": "https://properties.rentifyservices.com/privacy",
   "keywords": ["rentify", "property management", "rent", "tenants", "landlord"]
 }

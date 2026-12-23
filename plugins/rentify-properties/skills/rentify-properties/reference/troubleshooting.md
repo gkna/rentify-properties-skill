@@ -1,12 +1,12 @@
 # Connecting Rentify to Claude — when it doesn't work
 
-The connector is `https://rentify-mcp-ri6i3idrvq-el.a.run.app/mcp`. It uses standard OAuth with
+The `rentify` connector comes with this plugin. It uses standard OAuth with
 Rentify's own phone-OTP page; no key is ever copied by hand. Sign-in lasts 30 days, then the user
 reconnects the same way.
 
 | What the user sees | What it means | What to tell them |
 |---|---|---|
-| No Rentify tools at all | Connector not added or not switched on for this chat | Claude Code: install the plugin, then `/mcp` → rentify → Authenticate. Claude.ai: Settings → Connectors → add the URL above, Connect, then enable it in the chat's tools menu. |
+| No Rentify tools at all | Connector not connected or not switched on for this chat | Claude Code: install the plugin, then `/mcp` → rentify → Authenticate. Claude.ai: open the plugin's rentify connector, Connect, then enable it in the chat's tools menu. |
 | "Access denied" after a correct OTP | Signed in fine, but the account is not on the pilot's approved list | Access is invite-only for now. Ask the Rentify team to approve the phone number used. Retrying won't help until then. |
 | reCAPTCHA doesn't appear or keeps failing | Browser blocking Google's check (ad/privacy blockers, strict mode) | Allow the page, or use another browser, then try again. |
 | OTP never arrives | SMS delay or wrong number format | Include the country code (+91…), wait a minute, resend. |

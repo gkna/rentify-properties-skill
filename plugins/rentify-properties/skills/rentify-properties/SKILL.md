@@ -45,11 +45,10 @@ appear as `mcp__plugin_rentify-properties_rentify__get_my_contexts`).
    (with country code, e.g. +91…), complete the "I'm not a robot" check, enter the OTP from the SMS.
 3. The tab says you can return; come back and say "done".
 
-*Claude.ai or the Claude desktop chat (skill uploaded on its own):*
-1. Settings → **Connectors** → **Add custom connector**.
-2. Name: `Rentify`. URL: `https://rentify-mcp-ri6i3idrvq-el.a.run.app/mcp`. Add.
-3. Click **Connect** on the new connector and sign in with phone + OTP as above.
-4. In the chat, make sure the Rentify connector is switched on (the tools/"+" menu).
+*Claude.ai or the Claude desktop chat, with this plugin installed:*
+1. Open the plugin's **rentify** connector and choose **Connect**.
+2. Sign in with phone + OTP as above.
+3. In the chat, make sure the connector is switched on (the tools/"+" menu).
 
 Then retry `get_my_contexts`. See `reference/troubleshooting.md` if it still fails — in
 particular, **access is invite-only during the pilot**: a correct OTP can still be refused with
